@@ -1,0 +1,201 @@
+Name,Industry,AnnualRevenue,Phone,Website,BillingStreet,BillingCity,BillingState,BillingPostalCode,BillingCountry
+Vertex Technologies Pvt Ltd 1,Education,"$830,000",+1 352-868-6667,www.vertextechnologies1.com,463 Evergreen Ave,Austin,TX,73301,USA
+BlueWave Industries Pvt Ltd 2,Healthcare,"$4,000,000",+1 491-911-5752,www.bluewaveindustries2.com,316 Sunset Blvd,San Francisco,CA,94105,USA
+BlueWave Corp Pvt Ltd 3,Healthcare,"$897,000",+1 246-673-2478,www.bluewavecorp3.com,412 Sunset Blvd,Berlin,Berlin,10115,Germany
+Apex Systems Pvt Ltd 4,Manufacturing,"$5,000,000",+1 762-857-2088,www.apexsystems4.com,110 Market Street,Berlin,Berlin,10115,Germany
+GreenField Technologies Pvt Ltd 5,Healthcare,"$1,000,000",+1 455-294-7210,www.greenfieldtechnologies5.com,116 Market Street,Seattle,WA,98101,USA
+Vertex Solutions Pvt Ltd 6,Logistics,"$1,000,000",+1 464-379-8484,www.vertexsolutions6.com,836 Sunset Blvd,Seattle,WA,98101,USA
+Pioneer Technologies Pvt Ltd 7,Manufacturing,"$2,000,000",+1 809-608-6785,www.pioneertechnologies7.com,443 King Road,Dubai,Dubai,00000,UAE
+SkyNet Systems Pvt Ltd 8,Energy,"$710,000",+1 550-298-5662,www.skynetsystems8.com,565 King Road,Chicago,IL,60601,USA
+Apex Systems Pvt Ltd 9,Energy,"$782,000",+1 299-810-6087,www.apexsystems9.com,240 Evergreen Ave,Dubai,Dubai,00000,UAE
+SkyNet Systems Pvt Ltd 10,Energy,"$5,000,000",+1 550-478-5885,www.skynetsystems10.com,230 King Road,San Francisco,CA,94105,USA
+Nova Industries Pvt Ltd 11,Manufacturing,"$670,000",+1 770-394-1129,www.novaindustries11.com,328 Evergreen Ave,Austin,TX,73301,USA
+SkyNet Holdings Pvt Ltd 12,Real Estate,"$713,000",+1 627-513-2623,www.skynetholdings12.com,565 King Road,Berlin,Berlin,10115,Germany
+SkyNet Logistics Pvt Ltd 13,Healthcare,"$5,000,000",+1 893-478-4637,www.skynetlogistics13.com,479 Market Street,Austin,TX,73301,USA
+SkyNet Corp Pvt Ltd 14,Retail,"$2,000,000",+1 483-615-3483,www.skynetcorp14.com,318 Market Street,London,London,SW1A 1AA,UK
+GreenField Solutions Pvt Ltd 15,Healthcare,"$5,000,000",+1 262-891-6797,www.greenfieldsolutions15.com,373 Sunset Blvd,New York,NY,10001,USA
+Vertex Systems Pvt Ltd 16,Energy,"$1,000,000",+1 440-260-3145,www.vertexsystems16.com,697 Evergreen Ave,Chicago,IL,60601,USA
+Vertex Solutions Pvt Ltd 17,Information Technology,"$506,000",+1 882-831-7904,www.vertexsolutions17.com,731 King Road,London,London,SW1A 1AA,UK
+GreenField Holdings Pvt Ltd 18,Manufacturing,"$4,800,000",+1 357-910-1937,www.greenfieldholdings18.com,392 Evergreen Ave,Berlin,Berlin,10115,Germany
+BlueWave Holdings Pvt Ltd 19,Energy,"$704,000",+1 498-335-1632,www.bluewaveholdings19.com,721 Market Street,Chicago,IL,60601,USA
+SkyNet Industries Pvt Ltd 20,Finance,"$3,000,000",+1 410-867-8159,www.skynetindustries20.com,559 King Road,London,London,SW1A 1AA,UK
+Pioneer Logistics Pvt Ltd 21,Education,"$8,500,000",+1 855-219-6286,www.pioneerlogistics21.com,703 King Road,San Francisco,CA,94105,USA
+BlueWave Technologies Pvt Ltd 22,Logistics,"$7,400,000",+1 782-279-5200,www.bluewavetechnologies22.com,633 Evergreen Ave,Seattle,WA,98101,USA
+Apex Technologies Pvt Ltd 23,Manufacturing,"$4,000,000",+1 423-627-8949,www.apextechnologies23.com,726 Sunset Blvd,Austin,TX,73301,USA
+Pioneer Logistics Pvt Ltd 24,Healthcare,"$2,000,000",+1 776-281-7870,www.pioneerlogistics24.com,786 Sunset Blvd,Seattle,WA,98101,USA
+Vertex Solutions Pvt Ltd 25,Education,"$731,000",+1 943-261-5819,www.vertexsolutions25.com,959 Market Street,Dubai,Dubai,00000,UAE
+BlueWave Solutions Pvt Ltd 26,Finance,"$681,000",+1 930-757-2127,www.bluewavesolutions26.com,881 Market Street,Chicago,IL,60601,USA
+GreenField Systems Pvt Ltd 27,Healthcare,"$7,400,000",+1 813-830-8566,www.greenfieldsystems27.com,711 Market Street,New York,NY,10001,USA
+GreenField Solutions Pvt Ltd 28,Finance,"$807,000",+1 862-423-1656,www.greenfieldsolutions28.com,644 Sunset Blvd,Austin,TX,73301,USA
+Apex Solutions Pvt Ltd 29,Retail,"$3,000,000",+1 586-981-4218,www.apexsolutions29.com,81 King Road,New York,NY,10001,USA
+Pioneer Corp Pvt Ltd 30,Telecommunications,"$9,800,000",+1 405-211-6302,www.pioneercorp30.com,76 Market Street,London,London,SW1A 1AA,UK
+Apex Logistics Pvt Ltd 31,Healthcare,"$639,000",+1 972-548-7271,www.apexlogistics31.com,255 King Road,New York,NY,10001,USA
+Nova Technologies Pvt Ltd 32,Real Estate,"$567,000",+1 303-348-4434,www.novatechnologies32.com,584 Market Street,New York,NY,10001,USA
+Alpha Logistics Pvt Ltd 33,Information Technology,"$531,000",+1 780-752-9096,www.alphalogistics33.com,303 Evergreen Ave,New York,NY,10001,USA
+Vertex Corp Pvt Ltd 34,Telecommunications,"$9,500,000",+1 554-703-7875,www.vertexcorp34.com,998 Sunset Blvd,Chicago,IL,60601,USA
+Vertex Industries Pvt Ltd 35,Logistics,"$2,100,000",+1 323-929-9074,www.vertexindustries35.com,185 Market Street,San Francisco,CA,94105,USA
+SkyNet Industries Pvt Ltd 36,Telecommunications,"$2,000,000",+1 860-389-1486,www.skynetindustries36.com,435 Sunset Blvd,San Francisco,CA,94105,USA
+BlueWave Holdings Pvt Ltd 37,Energy,"$2,500,000",+1 693-516-6090,www.bluewaveholdings37.com,107 Market Street,Seattle,WA,98101,USA
+Pioneer Logistics Pvt Ltd 38,Real Estate,"$866,000",+1 571-899-9158,www.pioneerlogistics38.com,239 Evergreen Ave,San Francisco,CA,94105,USA
+SkyNet Technologies Pvt Ltd 39,Information Technology,"$747,000",+1 728-953-7834,www.skynettechnologies39.com,387 King Road,San Francisco,CA,94105,USA
+SkyNet Solutions Pvt Ltd 40,Information Technology,"$4,700,000",+1 358-432-4928,www.skynetsolutions40.com,483 King Road,New York,NY,10001,USA
+Pioneer Corp Pvt Ltd 41,Finance,"$3,000,000",+1 249-973-2416,www.pioneercorp41.com,404 Evergreen Ave,Dubai,Dubai,00000,UAE
+SkyNet Systems Pvt Ltd 42,Healthcare,"$1,000,000",+1 483-432-1811,www.skynetsystems42.com,832 Market Street,San Francisco,CA,94105,USA
+GreenField Corp Pvt Ltd 43,Finance,"$2,000,000",+1 436-461-7790,www.greenfieldcorp43.com,632 King Road,Berlin,Berlin,10115,Germany
+Alpha Technologies Pvt Ltd 44,Education,"$5,200,000",+1 261-788-6332,www.alphatechnologies44.com,298 Market Street,Seattle,WA,98101,USA
+BlueWave Systems Pvt Ltd 45,Retail,"$3,000,000",+1 624-976-8902,www.bluewavesystems45.com,897 King Road,Chicago,IL,60601,USA
+Alpha Holdings Pvt Ltd 46,Retail,"$4,000,000",+1 649-773-3536,www.alphaholdings46.com,975 Sunset Blvd,Austin,TX,73301,USA
+SkyNet Holdings Pvt Ltd 47,Retail,"$3,000,000",+1 273-483-3507,www.skynetholdings47.com,773 Evergreen Ave,Austin,TX,73301,USA
+SkyNet Solutions Pvt Ltd 48,Retail,"$4,000,000",+1 414-715-7975,www.skynetsolutions48.com,325 Evergreen Ave,Austin,TX,73301,USA
+GreenField Solutions Pvt Ltd 49,Healthcare,"$1,000,000",+1 289-558-6547,www.greenfieldsolutions49.com,551 Evergreen Ave,San Francisco,CA,94105,USA
+Pioneer Holdings Pvt Ltd 50,Telecommunications,"$3,700,000",+1 270-591-6462,www.pioneerholdings50.com,477 Evergreen Ave,New York,NY,10001,USA
+BlueWave Systems Pvt Ltd 51,Finance,"$3,000,000",+1 536-492-5601,www.bluewavesystems51.com,143 Sunset Blvd,Chicago,IL,60601,USA
+Pioneer Technologies Pvt Ltd 52,Manufacturing,"$752,000",+1 831-540-3148,www.pioneertechnologies52.com,550 King Road,Dubai,Dubai,00000,UAE
+SkyNet Industries Pvt Ltd 53,Information Technology,"$523,000",+1 855-371-9679,www.skynetindustries53.com,278 Market Street,Dubai,Dubai,00000,UAE
+Alpha Solutions Pvt Ltd 54,Healthcare,"$788,000",+1 739-471-8758,www.alphasolutions54.com,36 Market Street,Seattle,WA,98101,USA
+Vertex Technologies Pvt Ltd 55,Education,"$719,000",+1 897-438-8561,www.vertextechnologies55.com,454 Market Street,Chicago,IL,60601,USA
+Vertex Industries Pvt Ltd 56,Energy,"$536,000",+1 492-376-8287,www.vertexindustries56.com,673 King Road,Dubai,Dubai,00000,UAE
+Nova Industries Pvt Ltd 57,Education,"$579,000",+1 748-240-8210,www.novaindustries57.com,392 Market Street,Seattle,WA,98101,USA
+Alpha Corp Pvt Ltd 58,Real Estate,"$518,000",+1 756-543-3978,www.alphacorp58.com,998 Sunset Blvd,Dubai,Dubai,00000,UAE
+Vertex Industries Pvt Ltd 59,Information Technology,"$876,000",+1 529-588-4576,www.vertexindustries59.com,929 Evergreen Ave,Berlin,Berlin,10115,Germany
+BlueWave Logistics Pvt Ltd 60,Real Estate,"$4,000,000",+1 708-818-1712,www.bluewavelogistics60.com,272 Evergreen Ave,Seattle,WA,98101,USA
+BlueWave Corp Pvt Ltd 61,Energy,"$854,000",+1 448-663-2019,www.bluewavecorp61.com,724 Sunset Blvd,London,London,SW1A 1AA,UK
+BlueWave Holdings Pvt Ltd 62,Logistics,"$537,000",+1 802-588-1064,www.bluewaveholdings62.com,427 King Road,Chicago,IL,60601,USA
+BlueWave Holdings Pvt Ltd 63,Education,"$2,000,000",+1 215-836-1328,www.bluewaveholdings63.com,792 Sunset Blvd,Austin,TX,73301,USA
+Alpha Systems Pvt Ltd 64,Information Technology,"$747,000",+1 371-939-8212,www.alphasystems64.com,689 King Road,Seattle,WA,98101,USA
+Pioneer Industries Pvt Ltd 65,Education,"$3,000,000",+1 812-627-7754,www.pioneerindustries65.com,858 Market Street,London,London,SW1A 1AA,UK
+GreenField Systems Pvt Ltd 66,Manufacturing,"$1,000,000",+1 214-542-1143,www.greenfieldsystems66.com,492 Market Street,New York,NY,10001,USA
+Nova Technologies Pvt Ltd 67,Energy,"$1,000,000",+1 743-207-7879,www.novatechnologies67.com,526 Evergreen Ave,San Francisco,CA,94105,USA
+BlueWave Technologies Pvt Ltd 68,Healthcare,"$689,000",+1 799-985-4624,www.bluewavetechnologies68.com,864 Market Street,London,London,SW1A 1AA,UK
+Nova Systems Pvt Ltd 69,Logistics,"$7,600,000",+1 319-248-6493,www.novasystems69.com,657 Evergreen Ave,Chicago,IL,60601,USA
+Nova Holdings Pvt Ltd 70,Finance,"$4,000,000",+1 455-707-2968,www.novaholdings70.com,154 Market Street,Seattle,WA,98101,USA
+Apex Logistics Pvt Ltd 71,Energy,"$1,000,000",+1 262-584-9858,www.apexlogistics71.com,274 Market Street,Berlin,Berlin,10115,Germany
+Nova Holdings Pvt Ltd 72,Information Technology,"$862,000",+1 440-762-9442,www.novaholdings72.com,871 Evergreen Ave,Seattle,WA,98101,USA
+Alpha Logistics Pvt Ltd 73,Manufacturing,"$2,800,000",+1 655-528-2854,www.alphalogistics73.com,220 Market Street,San Francisco,CA,94105,USA
+Apex Solutions Pvt Ltd 74,Information Technology,"$517,000",+1 465-287-1329,www.apexsolutions74.com,156 Evergreen Ave,San Francisco,CA,94105,USA
+Pioneer Solutions Pvt Ltd 75,Information Technology,"$3,000,000",+1 567-371-5627,www.pioneersolutions75.com,84 Evergreen Ave,London,London,SW1A 1AA,UK
+Pioneer Systems Pvt Ltd 76,Real Estate,"$1,200,000",+1 259-253-8223,www.pioneersystems76.com,195 Market Street,London,London,SW1A 1AA,UK
+Vertex Corp Pvt Ltd 77,Information Technology,"$616,000",+1 576-512-9988,www.vertexcorp77.com,65 Market Street,Berlin,Berlin,10115,Germany
+Vertex Corp Pvt Ltd 78,Finance,"$7,300,000",+1 387-980-2568,www.vertexcorp78.com,82 King Road,San Francisco,CA,94105,USA
+BlueWave Logistics Pvt Ltd 79,Logistics,"$1,000,000",+1 470-912-6201,www.bluewavelogistics79.com,816 Sunset Blvd,Chicago,IL,60601,USA
+SkyNet Industries Pvt Ltd 80,Information Technology,"$7,900,000",+1 714-793-2891,www.skynetindustries80.com,739 Evergreen Ave,New York,NY,10001,USA
+Pioneer Systems Pvt Ltd 81,Healthcare,"$810,000",+1 330-425-3021,www.pioneersystems81.com,12 King Road,Dubai,Dubai,00000,UAE
+Apex Logistics Pvt Ltd 82,Real Estate,"$4,000,000",+1 730-998-7271,www.apexlogistics82.com,686 King Road,New York,NY,10001,USA
+Apex Logistics Pvt Ltd 83,Education,"$1,600,000",+1 715-945-6440,www.apexlogistics83.com,39 Evergreen Ave,New York,NY,10001,USA
+SkyNet Systems Pvt Ltd 84,Retail,"$5,000,000",+1 757-403-4507,www.skynetsystems84.com,566 Evergreen Ave,Chicago,IL,60601,USA
+SkyNet Holdings Pvt Ltd 85,Real Estate,"$770,000",+1 614-730-7438,www.skynetholdings85.com,737 Market Street,Berlin,Berlin,10115,Germany
+Apex Corp Pvt Ltd 86,Logistics,"$2,000,000",+1 506-585-7219,www.apexcorp86.com,595 Sunset Blvd,Berlin,Berlin,10115,Germany
+GreenField Solutions Pvt Ltd 87,Retail,"$3,000,000",+1 272-486-6500,www.greenfieldsolutions87.com,739 Market Street,Berlin,Berlin,10115,Germany
+Pioneer Systems Pvt Ltd 88,Retail,"$4,800,000",+1 488-295-4814,www.pioneersystems88.com,31 Sunset Blvd,London,London,SW1A 1AA,UK
+Vertex Corp Pvt Ltd 89,Healthcare,"$713,000",+1 929-618-4605,www.vertexcorp89.com,408 Evergreen Ave,Chicago,IL,60601,USA
+Pioneer Industries Pvt Ltd 90,Finance,"$794,000",+1 463-519-8674,www.pioneerindustries90.com,641 Market Street,London,London,SW1A 1AA,UK
+Pioneer Corp Pvt Ltd 91,Energy,"$1,000,000",+1 656-789-7873,www.pioneercorp91.com,442 Sunset Blvd,Chicago,IL,60601,USA
+SkyNet Logistics Pvt Ltd 92,Real Estate,"$1,000,000",+1 354-639-5563,www.skynetlogistics92.com,94 King Road,Berlin,Berlin,10115,Germany
+SkyNet Logistics Pvt Ltd 93,Healthcare,"$705,000",+1 644-611-6624,www.skynetlogistics93.com,11 Evergreen Ave,San Francisco,CA,94105,USA
+Apex Technologies Pvt Ltd 94,Manufacturing,"$541,000",+1 272-341-7143,www.apextechnologies94.com,725 Market Street,Seattle,WA,98101,USA
+Pioneer Technologies Pvt Ltd 95,Finance,"$3,000,000",+1 834-759-4874,www.pioneertechnologies95.com,500 Market Street,Chicago,IL,60601,USA
+Alpha Industries Pvt Ltd 96,Healthcare,"$518,000",+1 924-293-2951,www.alphaindustries96.com,920 Sunset Blvd,Dubai,Dubai,00000,UAE
+Nova Logistics Pvt Ltd 97,Logistics,"$814,000",+1 443-817-2321,www.novalogistics97.com,990 Sunset Blvd,New York,NY,10001,USA
+Pioneer Industries Pvt Ltd 98,Information Technology,"$4,000,000",+1 207-812-2611,www.pioneerindustries98.com,937 Evergreen Ave,Austin,TX,73301,USA
+Alpha Solutions Pvt Ltd 99,Information Technology,"$3,000,000",+1 955-361-3991,www.alphasolutions99.com,704 Sunset Blvd,Berlin,Berlin,10115,Germany
+BlueWave Technologies Pvt Ltd 100,Logistics,"$893,000",+1 739-375-6651,www.bluewavetechnologies100.com,163 Sunset Blvd,London,London,SW1A 1AA,UK
+Alpha Holdings Pvt Ltd 101,Retail,"$2,800,000",+1 654-445-4598,www.alphaholdings101.com,77 Evergreen Ave,Austin,TX,73301,USA
+Apex Industries Pvt Ltd 102,Real Estate,"$2,000,000",+1 665-651-5582,www.apexindustries102.com,862 Evergreen Ave,Berlin,Berlin,10115,Germany
+BlueWave Solutions Pvt Ltd 103,Logistics,"$5,000,000",+1 425-557-3434,www.bluewavesolutions103.com,253 King Road,Chicago,IL,60601,USA
+Vertex Technologies Pvt Ltd 104,Education,"$6,800,000",+1 428-299-6175,www.vertextechnologies104.com,162 Sunset Blvd,Dubai,Dubai,00000,UAE
+Vertex Industries Pvt Ltd 105,Healthcare,"$3,000,000",+1 229-820-8927,www.vertexindustries105.com,960 Evergreen Ave,Seattle,WA,98101,USA
+Vertex Industries Pvt Ltd 106,Healthcare,"$1,000,000",+1 444-740-2690,www.vertexindustries106.com,93 Market Street,Austin,TX,73301,USA
+GreenField Solutions Pvt Ltd 107,Education,"$8,400,000",+1 791-689-4890,www.greenfieldsolutions107.com,417 King Road,San Francisco,CA,94105,USA
+Apex Logistics Pvt Ltd 108,Manufacturing,"$786,000",+1 379-322-2034,www.apexlogistics108.com,462 King Road,Berlin,Berlin,10115,Germany
+SkyNet Solutions Pvt Ltd 109,Manufacturing,"$1,100,000",+1 661-243-8531,www.skynetsolutions109.com,220 Market Street,Dubai,Dubai,00000,UAE
+Pioneer Technologies Pvt Ltd 110,Logistics,"$847,000",+1 283-633-2120,www.pioneertechnologies110.com,714 Evergreen Ave,Seattle,WA,98101,USA
+SkyNet Holdings Pvt Ltd 111,Logistics,"$2,500,000",+1 755-471-2237,www.skynetholdings111.com,159 Sunset Blvd,San Francisco,CA,94105,USA
+SkyNet Industries Pvt Ltd 112,Education,"$759,000",+1 209-946-5387,www.skynetindustries112.com,87 King Road,Chicago,IL,60601,USA
+Pioneer Systems Pvt Ltd 113,Education,"$1,000,000",+1 974-692-2153,www.pioneersystems113.com,754 King Road,London,London,SW1A 1AA,UK
+Vertex Technologies Pvt Ltd 114,Finance,"$775,000",+1 262-859-9979,www.vertextechnologies114.com,409 Sunset Blvd,New York,NY,10001,USA
+Pioneer Solutions Pvt Ltd 115,Healthcare,"$622,000",+1 778-878-8331,www.pioneersolutions115.com,958 King Road,San Francisco,CA,94105,USA
+Pioneer Technologies Pvt Ltd 116,Real Estate,"$8,300,000",+1 420-723-8903,www.pioneertechnologies116.com,624 Market Street,San Francisco,CA,94105,USA
+Nova Logistics Pvt Ltd 117,Telecommunications,"$4,000,000",+1 877-481-4940,www.novalogistics117.com,322 King Road,Berlin,Berlin,10115,Germany
+GreenField Logistics Pvt Ltd 118,Information Technology,"$3,000,000",+1 895-560-5707,www.greenfieldlogistics118.com,549 King Road,Dubai,Dubai,00000,UAE
+Pioneer Technologies Pvt Ltd 119,Information Technology,"$3,000,000",+1 617-472-4198,www.pioneertechnologies119.com,479 King Road,London,London,SW1A 1AA,UK
+Vertex Solutions Pvt Ltd 120,Healthcare,"$2,300,000",+1 440-814-4294,www.vertexsolutions120.com,909 Market Street,Dubai,Dubai,00000,UAE
+BlueWave Technologies Pvt Ltd 121,Information Technology,"$612,000",+1 631-974-4450,www.bluewavetechnologies121.com,154 King Road,Austin,TX,73301,USA
+Nova Logistics Pvt Ltd 122,Telecommunications,"$3,000,000",+1 491-459-7384,www.novalogistics122.com,757 Sunset Blvd,Dubai,Dubai,00000,UAE
+SkyNet Logistics Pvt Ltd 123,Energy,"$2,900,000",+1 322-947-8039,www.skynetlogistics123.com,598 Sunset Blvd,London,London,SW1A 1AA,UK
+BlueWave Systems Pvt Ltd 124,Energy,"$9,200,000",+1 962-539-9043,www.bluewavesystems124.com,790 Evergreen Ave,New York,NY,10001,USA
+Pioneer Logistics Pvt Ltd 125,Manufacturing,"$575,000",+1 697-685-2739,www.pioneerlogistics125.com,904 Evergreen Ave,London,London,SW1A 1AA,UK
+Pioneer Corp Pvt Ltd 126,Telecommunications,"$1,000,000",+1 985-783-3193,www.pioneercorp126.com,195 Market Street,San Francisco,CA,94105,USA
+Pioneer Holdings Pvt Ltd 127,Logistics,"$721,000",+1 767-652-1165,www.pioneerholdings127.com,413 King Road,Seattle,WA,98101,USA
+Pioneer Corp Pvt Ltd 128,Education,"$583,000",+1 718-222-9147,www.pioneercorp128.com,687 Evergreen Ave,San Francisco,CA,94105,USA
+SkyNet Systems Pvt Ltd 129,Logistics,"$575,000",+1 596-354-5313,www.skynetsystems129.com,15 Evergreen Ave,London,London,SW1A 1AA,UK
+BlueWave Logistics Pvt Ltd 130,Real Estate,"$5,000,000",+1 668-937-2186,www.bluewavelogistics130.com,489 Sunset Blvd,New York,NY,10001,USA
+Pioneer Industries Pvt Ltd 131,Healthcare,"$5,000,000",+1 309-504-8692,www.pioneerindustries131.com,571 Sunset Blvd,London,London,SW1A 1AA,UK
+Nova Systems Pvt Ltd 132,Telecommunications,"$5,000,000",+1 831-904-4960,www.novasystems132.com,715 Sunset Blvd,San Francisco,CA,94105,USA
+Apex Industries Pvt Ltd 133,Healthcare,"$754,000",+1 386-743-1850,www.apexindustries133.com,160 Sunset Blvd,Austin,TX,73301,USA
+Apex Logistics Pvt Ltd 134,Telecommunications,"$586,000",+1 567-703-1364,www.apexlogistics134.com,218 King Road,Austin,TX,73301,USA
+Vertex Holdings Pvt Ltd 135,Telecommunications,"$724,000",+1 391-919-7678,www.vertexholdings135.com,141 Evergreen Ave,Austin,TX,73301,USA
+Pioneer Logistics Pvt Ltd 136,Real Estate,"$630,000",+1 779-729-4757,www.pioneerlogistics136.com,435 Sunset Blvd,Dubai,Dubai,00000,UAE
+Alpha Industries Pvt Ltd 137,Finance,"$1,000,000",+1 997-334-9240,www.alphaindustries137.com,680 Sunset Blvd,Austin,TX,73301,USA
+Pioneer Technologies Pvt Ltd 138,Finance,"$2,700,000",+1 798-849-2540,www.pioneertechnologies138.com,268 King Road,Dubai,Dubai,00000,UAE
+Nova Industries Pvt Ltd 139,Healthcare,"$2,000,000",+1 230-812-7418,www.novaindustries139.com,473 Market Street,San Francisco,CA,94105,USA
+GreenField Technologies Pvt Ltd 140,Retail,"$881,000",+1 575-200-9313,www.greenfieldtechnologies140.com,301 Sunset Blvd,Seattle,WA,98101,USA
+Nova Holdings Pvt Ltd 141,Education,"$724,000",+1 215-433-4167,www.novaholdings141.com,666 Sunset Blvd,Seattle,WA,98101,USA
+GreenField Holdings Pvt Ltd 142,Education,"$4,000,000",+1 227-793-4591,www.greenfieldholdings142.com,941 Market Street,San Francisco,CA,94105,USA
+SkyNet Logistics Pvt Ltd 143,Real Estate,"$2,200,000",+1 949-707-8686,www.skynetlogistics143.com,310 Sunset Blvd,London,London,SW1A 1AA,UK
+Pioneer Industries Pvt Ltd 144,Education,"$2,000,000",+1 220-232-1616,www.pioneerindustries144.com,33 Sunset Blvd,Dubai,Dubai,00000,UAE
+SkyNet Holdings Pvt Ltd 145,Education,"$787,000",+1 847-548-8997,www.skynetholdings145.com,48 Sunset Blvd,London,London,SW1A 1AA,UK
+BlueWave Holdings Pvt Ltd 146,Logistics,"$1,500,000",+1 339-665-5718,www.bluewaveholdings146.com,314 Evergreen Ave,Austin,TX,73301,USA
+Alpha Technologies Pvt Ltd 147,Telecommunications,"$8,800,000",+1 823-388-6090,www.alphatechnologies147.com,948 King Road,Berlin,Berlin,10115,Germany
+Nova Technologies Pvt Ltd 148,Information Technology,"$7,800,000",+1 865-922-2597,www.novatechnologies148.com,885 Sunset Blvd,Dubai,Dubai,00000,UAE
+Vertex Systems Pvt Ltd 149,Retail,"$4,900,000",+1 303-275-9915,www.vertexsystems149.com,395 Market Street,San Francisco,CA,94105,USA
+Vertex Logistics Pvt Ltd 150,Education,"$3,500,000",+1 755-332-8028,www.vertexlogistics150.com,567 Evergreen Ave,Austin,TX,73301,USA
+Alpha Systems Pvt Ltd 151,Logistics,"$566,000",+1 688-566-4117,www.alphasystems151.com,77 King Road,London,London,SW1A 1AA,UK
+Apex Logistics Pvt Ltd 152,Energy,"$3,000,000",+1 895-287-9981,www.apexlogistics152.com,693 Evergreen Ave,Chicago,IL,60601,USA
+SkyNet Corp Pvt Ltd 153,Finance,"$3,300,000",+1 603-858-8021,www.skynetcorp153.com,898 King Road,Dubai,Dubai,00000,UAE
+Alpha Corp Pvt Ltd 154,Finance,"$1,000,000",+1 332-751-6738,www.alphacorp154.com,691 Evergreen Ave,Austin,TX,73301,USA
+SkyNet Systems Pvt Ltd 155,Logistics,"$2,000,000",+1 640-233-1680,www.skynetsystems155.com,577 Evergreen Ave,Dubai,Dubai,00000,UAE
+Apex Corp Pvt Ltd 156,Education,"$5,100,000",+1 571-996-8621,www.apexcorp156.com,344 Evergreen Ave,Chicago,IL,60601,USA
+Apex Technologies Pvt Ltd 157,Manufacturing,"$583,000",+1 671-740-6015,www.apextechnologies157.com,567 Evergreen Ave,Austin,TX,73301,USA
+Apex Logistics Pvt Ltd 158,Information Technology,"$4,000,000",+1 611-968-3156,www.apexlogistics158.com,995 Market Street,Berlin,Berlin,10115,Germany
+BlueWave Corp Pvt Ltd 159,Retail,"$4,000,000",+1 243-643-9522,www.bluewavecorp159.com,832 Evergreen Ave,Seattle,WA,98101,USA
+SkyNet Technologies Pvt Ltd 160,Information Technology,"$3,700,000",+1 653-351-7663,www.skynettechnologies160.com,96 Sunset Blvd,Dubai,Dubai,00000,UAE
+BlueWave Holdings Pvt Ltd 161,Retail,"$5,000,000",+1 589-906-8986,www.bluewaveholdings161.com,300 Market Street,Seattle,WA,98101,USA
+Vertex Solutions Pvt Ltd 162,Real Estate,"$857,000",+1 527-654-7458,www.vertexsolutions162.com,849 King Road,London,London,SW1A 1AA,UK
+Pioneer Solutions Pvt Ltd 163,Real Estate,"$7,300,000",+1 672-449-1623,www.pioneersolutions163.com,247 King Road,Chicago,IL,60601,USA
+BlueWave Solutions Pvt Ltd 164,Retail,"$837,000",+1 452-422-7085,www.bluewavesolutions164.com,411 Evergreen Ave,New York,NY,10001,USA
+Vertex Industries Pvt Ltd 165,Healthcare,"$5,000,000",+1 903-716-4284,www.vertexindustries165.com,787 Evergreen Ave,London,London,SW1A 1AA,UK
+Nova Corp Pvt Ltd 166,Education,"$5,100,000",+1 764-920-8298,www.novacorp166.com,223 Market Street,Seattle,WA,98101,USA
+Vertex Technologies Pvt Ltd 167,Manufacturing,"$4,600,000",+1 890-459-8136,www.vertextechnologies167.com,310 Sunset Blvd,Seattle,WA,98101,USA
+SkyNet Logistics Pvt Ltd 168,Real Estate,"$5,000,000",+1 431-768-2758,www.skynetlogistics168.com,227 King Road,Austin,TX,73301,USA
+GreenField Technologies Pvt Ltd 169,Healthcare,"$4,000,000",+1 263-475-4924,www.greenfieldtechnologies169.com,246 Market Street,Chicago,IL,60601,USA
+Nova Holdings Pvt Ltd 170,Real Estate,"$1,300,000",+1 542-575-6823,www.novaholdings170.com,148 Sunset Blvd,San Francisco,CA,94105,USA
+Pioneer Industries Pvt Ltd 171,Healthcare,"$585,000",+1 888-347-3605,www.pioneerindustries171.com,284 King Road,Seattle,WA,98101,USA
+Pioneer Systems Pvt Ltd 172,Manufacturing,"$9,500,000",+1 544-759-9877,www.pioneersystems172.com,438 Market Street,Seattle,WA,98101,USA
+Apex Systems Pvt Ltd 173,Education,"$6,600,000",+1 869-335-4010,www.apexsystems173.com,976 King Road,Dubai,Dubai,00000,UAE
+Vertex Holdings Pvt Ltd 174,Real Estate,"$9,800,000",+1 718-542-6038,www.vertexholdings174.com,153 King Road,Chicago,IL,60601,USA
+BlueWave Systems Pvt Ltd 175,Finance,"$3,000,000",+1 222-552-7308,www.bluewavesystems175.com,426 Sunset Blvd,New York,NY,10001,USA
+GreenField Logistics Pvt Ltd 176,Education,"$2,700,000",+1 468-780-2502,www.greenfieldlogistics176.com,979 Sunset Blvd,San Francisco,CA,94105,USA
+GreenField Industries Pvt Ltd 177,Information Technology,"$7,300,000",+1 593-265-4315,www.greenfieldindustries177.com,643 Sunset Blvd,Austin,TX,73301,USA
+Vertex Logistics Pvt Ltd 178,Telecommunications,"$5,000,000",+1 809-774-1958,www.vertexlogistics178.com,761 King Road,Berlin,Berlin,10115,Germany
+Vertex Technologies Pvt Ltd 179,Information Technology,"$4,000,000",+1 380-533-4300,www.vertextechnologies179.com,916 Evergreen Ave,Chicago,IL,60601,USA
+BlueWave Logistics Pvt Ltd 180,Manufacturing,"$780,000",+1 393-371-7830,www.bluewavelogistics180.com,998 Market Street,Berlin,Berlin,10115,Germany
+Pioneer Solutions Pvt Ltd 181,Energy,"$6,400,000",+1 820-235-5690,www.pioneersolutions181.com,202 King Road,San Francisco,CA,94105,USA
+Vertex Corp Pvt Ltd 182,Finance,"$1,500,000",+1 765-735-3591,www.vertexcorp182.com,849 Evergreen Ave,New York,NY,10001,USA
+BlueWave Solutions Pvt Ltd 183,Information Technology,"$748,000",+1 802-755-7301,www.bluewavesolutions183.com,416 King Road,New York,NY,10001,USA
+Apex Holdings Pvt Ltd 184,Finance,"$802,000",+1 883-824-1338,www.apexholdings184.com,422 Evergreen Ave,Austin,TX,73301,USA
+SkyNet Industries Pvt Ltd 185,Logistics,"$2,000,000",+1 548-998-2147,www.skynetindustries185.com,752 Sunset Blvd,Berlin,Berlin,10115,Germany
+Alpha Systems Pvt Ltd 186,Education,"$2,000,000",+1 701-257-5220,www.alphasystems186.com,489 Evergreen Ave,Austin,TX,73301,USA
+Apex Logistics Pvt Ltd 187,Energy,"$4,200,000",+1 865-633-9913,www.apexlogistics187.com,968 Evergreen Ave,Seattle,WA,98101,USA
+Pioneer Logistics Pvt Ltd 188,Healthcare,"$1,000,000",+1 969-795-1630,www.pioneerlogistics188.com,226 King Road,Austin,TX,73301,USA
+Apex Technologies Pvt Ltd 189,Real Estate,"$2,000,000",+1 385-349-6414,www.apextechnologies189.com,506 Market Street,Berlin,Berlin,10115,Germany
+SkyNet Corp Pvt Ltd 190,Information Technology,"$3,000,000",+1 653-587-3754,www.skynetcorp190.com,758 King Road,Austin,TX,73301,USA
+Alpha Industries Pvt Ltd 191,Finance,"$570,000",+1 706-842-2053,www.alphaindustries191.com,766 Evergreen Ave,New York,NY,10001,USA
+Alpha Industries Pvt Ltd 192,Logistics,"$543,000",+1 208-799-6231,www.alphaindustries192.com,971 Evergreen Ave,Austin,TX,73301,USA
+Apex Holdings Pvt Ltd 193,Retail,"$560,000",+1 773-715-1206,www.apexholdings193.com,650 King Road,London,London,SW1A 1AA,UK
+Nova Solutions Pvt Ltd 194,Information Technology,"$4,000,000",+1 416-262-9987,www.novasolutions194.com,138 King Road,San Francisco,CA,94105,USA
+BlueWave Systems Pvt Ltd 195,Retail,"$807,000",+1 261-644-6970,www.bluewavesystems195.com,655 King Road,San Francisco,CA,94105,USA
+BlueWave Technologies Pvt Ltd 196,Education,"$6,600,000",+1 400-403-5923,www.bluewavetechnologies196.com,131 Market Street,London,London,SW1A 1AA,UK
+BlueWave Solutions Pvt Ltd 197,Telecommunications,"$7,500,000",+1 817-610-6842,www.bluewavesolutions197.com,662 Evergreen Ave,Chicago,IL,60601,USA
+Alpha Logistics Pvt Ltd 198,Energy,"$695,000",+1 461-589-9091,www.alphalogistics198.com,984 King Road,Dubai,Dubai,00000,UAE
+BlueWave Logistics Pvt Ltd 199,Education,"$4,000,000",+1 852-326-6063,www.bluewavelogistics199.com,373 Sunset Blvd,Austin,TX,73301,USA
+GreenField Logistics Pvt Ltd 200,Healthcare,"$5,000,000",+1 590-591-2004,www.greenfieldlogistics200.com,15 Sunset Blvd,Seattle,WA,98101,USA
